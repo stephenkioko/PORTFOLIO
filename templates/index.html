@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Stephen Kioko - Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <div class="logo">SK</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <p class="hello">Hello, I'm</p>
+    <h1>Stephen Kioko</h1>
+    <section id="about" class="card">
+        <h3>About Me</h3>
+    <h2>IT Graduate <span> | Junior Software Developer</span></h2>
+    <p class="desc">I build clean, functional web applications with Python & Flask, and I'm always learning new tools to solve real-world problems.</p>
+    </section>
+        <div class="buttons">
+        <a href="#projects" class="btn-blue">View My Work</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+    </div>
+</section>
+
+<section id="skills">
+    <h3 class="section-title">Skills & Expertise</h3>
+    <div class="grid">
+        <div class="card">
+            <h4>Python & Flask</h4>
+            <p>Building robust web applications with Flask, SQLAlchemy, and Flask-Login.</p>
+            <span class="tag">Flask</span> <span class="tag">Python</span> <span class="tag">SQLAlchemy</span>
+        </div>
+        <div class="card">
+            <h4>Fronted</h4>
+            <p>Creating responsive, modern interfaces with HTML, CSS, and JavaScript.</p>
+            <span class="tag">HTML</span>  <span class="tag">CSS</span> <span class="tag">JavaScript</span>
+        </div>
+        <div class="card">
+            <h4>Database</h4>
+            <p>Designing and managing databases with SQLite and MySQL,migrations with Alembic.</p>
+            <span class="tag">SQLite</span> <span class="tag">MySQL</span> <span class="tag">Alembic</span>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h3 class="section-title">Featured Project</h3>
+    <div class="card project">
+        <span class="badge">FEATURED</span>
+        <h4>Management System</h4>
+        <p>A comprehensive web application for managing members data</p>
+        <ul>
+            <li>Proper role selection</li>
+            <li>Protection of specific roles for admin</li>
+            <li>Responsiveness</li>
+        </ul>
+        <div>
+            <span class="tag">Python</span> <span class="tag">Flask</span> <span class="tag">SQLite</span> <span class="tag">HTML</span>
+        </div>
+        <br>
+        <a href="https://github.com/stephenkioko/Management-System.git" class="btn-blue" target="_blank">View Project </a>
+        <a href="https://github.com/stephenkioko" class="btn-blue" target="_blank">View All Projects </a>
+    </div>
+</section>
+
+<footer id="contact">
+    <h3>Get In Touch</h3>
+    <p>I'm always open to new opportunities, or just a chat about tech.</p>
+    <a href="mailto:kiokostephen2000@gmail.com" class="btn-blue">Send Message</a>
+    <p class="small">&copy; 2026 Stephen Kioko. Built with Flask & Python.</p>
+</footer>
+</body>
+</html>

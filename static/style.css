@@ -1,0 +1,19 @@
+body { background: #0f172a; color: white; font-family: Arial, sans-serif; margin: 0; }
+header { display: flex; justify-content: space-between; padding: 20px 40px; align-items: center; }
+.logo { background: #2563eb; width: 45px; height: 45px; display: flex; align-items: center;justify-content: center; border-radius: 10px; font-weight: bold; }
+nav a { color: #cbd5e1; text-decoration: none; margin-left: 20px; }
+.hero { text-align: center; padding: 60px 20px; }
+.hello { color: #60a5fa }
+h1 { font-size: 48px; margin: 5px 0; }
+h2 span { color: #60a5fa }
+.desc { color: #94a3b8;max-width: 600px; margin: 15px auto; }
+.btn-blue { background: #2563eb; color: white; padding: 12px 20px; border-radius:8px; text-decoration: none; display: inline-block; }
+.btn-outline { border: 1px solid #475560; color: white; padding: 12px 20px; border-radius:8px; text-decoration: none; display: inline-block; }
+.card { background: 1e2963eb; margin: 20px auto; padding: 25px; border-radius: 12px; max-width: 800px; }
+.section-tile { text-align: center; }
+.grid { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+.grid .card { max-width: 260px; margin: 0; }
+.tag { background: #334155; padding: 4px 10px; border-radius: 20px; font-size: 12px; display: inline-block; margin: 3px 2px; }
+.badge { background: #2563eb; padding: 4px 10px; border-radius: 20px; font-size: 12px; }
+footer { text-align: center; padding: 40px 20px; }
+.small { color: #64748b; font-size: 13px; margin-top: 20px;}
